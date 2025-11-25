@@ -1,0 +1,16 @@
+{
+  "Interval_Read_Performance_Trend":{
+    "more_insights_xpath": "//div[@class='bottom-section-2']",
+    "interval_trend_xpath": "//a[text()='Interval Read Performance Trend']",
+    "heading1_xpath": "//h3[contains(text(),'Interval Read Performance')]",
+    "title1_xpath": "//a[contains(text(),'Interval Read Performance Dashboard')]",
+    "title1_status_xpath": "/html/body/div[1]/section/div/div/div[2]/div/div/div[2]/div/table/tbody/tr[1]/td[2]",
+    "title1_descr_xpath": "//p[contains(text(),'Interval Read Performance Dashboard')]",
+    "title2_xpath": "//a[contains(text(),'Interval Read Performance Trend')]",
+    "title2_status_xpath": "/html/body/div[1]/section/div/div/div[2]/div/div/div[2]/div/table/tbody/tr[2]/td[2]",
+    "title2_descr_xpath": "//p[contains(text(),'Interval Read Performance Trend')]"
+  },
+  "Interval_Read_Performance_Dashboard":{
+    "tepco_jobs_xpath": "//button[contains(text(),'TEPCO_JOBS')]"
+  }
+}
